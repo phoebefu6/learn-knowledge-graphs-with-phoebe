@@ -55,7 +55,7 @@ target).
   phrases above are the only self-references; "session 5" cross-references are fine.
 - Attribution "by Phoebe Fu". Never "built with" a tool.
 - No cross marks anywhere (✗ ✘ ✕ ❌ ×). Label states in words ("not found", "missing").
-- Never "draw"/"draws". English words only.
+- Describe chance in plain words. English words only.
 - Every number comes from the map or sources-verified, or is printed by a widget on the page.
   SPARQL or Cypher you show but the page cannot run: never print an invented output; say "run it
   at query.wikidata.org" or "in Neo4j" as Self-study.
